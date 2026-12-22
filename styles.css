@@ -100,23 +100,10 @@ html[lang="zh-CN"] .h2 {
   justify-content: space-between;
   gap: 24px;
 }
-.nav__brand { display: flex; align-items: center; gap: 10px; }
-.nav__mark {
-  display: block;
-  width: 34px; height: 34px;
-  flex: none;
-  background: currentColor;
-  -webkit-mask: url("/assets/brand/mark.svg") center / contain no-repeat;
-  mask: url("/assets/brand/mark.svg") center / contain no-repeat;
-}
-.nav__name {
-  font-family: var(--sans);
-  font-weight: 700;
-  font-size: 14px;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-}
-.nav__name em { font-style: italic; color: var(--ink-2); font-weight: 300; }
+.nav__brand { display: flex; align-items: center; }
+.nav__logo, .foot__logo { display: block; height: auto; }
+.nav__logo { width: 280px; }
+.foot__logo { width: 200px; }
 
 .nav__links { display: flex; gap: 28px; }
 .nav__links a {
@@ -140,6 +127,7 @@ html[lang="en"] .lang .lang__zh { opacity: .35; }
 
 @media (max-width: 900px) {
   .nav__links { display: none; }
+  .nav__logo { width: 200px; }
 }
 
 /* ---------- HERO ---------- */
@@ -1298,6 +1286,7 @@ html[lang="zh-CN"] .hero__title {
   margin: 0 0 8px;
   letter-spacing: 0.04em;
 }
+h1.hero__tag { font-weight: 400; }
 html[lang="zh-CN"] .hero__tag {
   font-family: var(--serif-cn);
   font-style: normal;
